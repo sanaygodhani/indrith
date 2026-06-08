@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON GLOW: Digital Sculpture | INDRITH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    
+    <!-- Immersive loading screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-label mono">[ SYNCING DIGITAL TWIN ]</span>
+            <span class="loader-text">NEON-GLOW // SCULPTURE</span>
+            <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- HUD Layout -->
+    <header class="hud-header">
+        <div class="hud-left">
+            <a href="../../index.html" class="back-link mono">
+                <span class="arrow">←</span> RETURN TO HUB
+            </a>
+        </div>
+        <div class="hud-center">
+            <span class="hud-title font-serif">NEON GLOW</span>
+        </div>
+        <div class="hud-right">
+            <span class="mono">TWIN_MODE: [ PBR_RAYTRACED ]</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- WebGL Screen Section -->
+        <section class="viewport-section" id="viewport-section">
+            <div class="canvas-container">
+                <canvas id="canvas-webgl"></canvas>
+            </div>
+
+            <!-- Left HUD Info (Technical metadata) -->
+            <div class="hud-left-panel mono">
+                <div class="hud-panel-group">
+                    <span class="group-label">STATION REF</span>
+                    <span class="group-val">NEON-GLOW // TWIN-02</span>
+                </div>
+                <div class="hud-panel-group">
+                    <span class="group-label">IOR BENCHMARK</span>
+                    <span class="group-val benchmark-ior">GLASS // IOR: 1.5</span>
+                </div>
+                <div class="hud-panel-group">
+                    <span class="group-label">SPATIAL INDEX</span>
+                    <span class="group-val render-fps">FPS: 60 // GLOW_STABLE</span>
+                </div>
+            </div>
+
+            <!-- Right Slider Panel (Interactive playground) -->
+            <div class="hud-control-panel">
+                <div class="panel-header">
+                    <span class="mono panel-title">[ PHOTON SCULPTOR ]</span>
+                    <div class="status-dot"></div>
+                </div>
+                <div class="panel-content">
+                    <div class="slider-group">
+                        <div class="slider-labels mono">
+                            <span>TRANSMISSION</span>
+                            <span class="val-display" id="val-trans">0.9</span>
+                        </div>
+                        <input type="range" id="param-trans" min="0.0" max="1.0" step="0.05" value="0.9" class="hud-slider">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-labels mono">
+                            <span>REFRACTION INDEX (IOR)</span>
+                            <span class="val-display" id="val-ior">1.50</span>
+                        </div>
+                        <input type="range" id="param-ior" min="1.00" max="2.00" step="0.02" value="1.50" class="hud-slider">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-labels mono">
+                            <span>VOLUMETRIC GLOW</span>
+                            <span class="val-display" id="val-glow">2.0</span>
+                        </div>
+                        <input type="range" id="param-glow" min="0.5" max="4.0" step="0.1" value="2.0" class="hud-slider">
+                    </div>
+                    <div class="slider-group">
+                        <div class="slider-labels mono">
+                            <span>TWIST RESOLUTION</span>
+                            <span class="val-display" id="val-twist">1.0</span>
+                        </div>
+                        <input type="range" id="param-twist" min="0.2" max="2.5" step="0.1" value="1.0" class="hud-slider">
+                    </div>
+                    <button class="hud-btn mono" id="btn-reset">RESET TWIN STATE</button>
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- Project Brief Content (Editorial style) -->
+        <section class="project-content" id="project-content">
+            <div class="container">
+                <div class="content-header">
+                    <span class="mono category">[ SPATIAL LIGHT INSTALLATION ]</span>
+                    <h1 class="project-title font-serif">NEON GLOW: Intersecting Glass Refraction & Volumetric Light</h1>
+                </div>
+                
+                <div class="project-meta-grid">
+                    <div class="meta-col">
+                        <span class="meta-label mono">CLIENT</span>
+                        <span class="meta-value font-serif">Neon Glow Inc.</span>
+                    </div>
+                    <div class="meta-col">
+                        <span class="meta-label mono">SERVICES</span>
+                        <span class="meta-value font-serif">Interactive Architectural Twins / Volumetric PBR Shader Design</span>
+                    </div>
+                    <div class="meta-col">
+                        <span class="meta-label mono">YEAR</span>
+                        <span class="meta-value font-serif">2026</span>
+                    </div>
+                </div>
+
+                <div class="editorial-grid">
+                    <div class="col-main">
+                        <p class="lead-text font-serif">How do you transport spatial light installations into the digital realm? Neon Glow Inc, an design firm engineering luxury glass and gas lighting systems for architectural structures, requested an online showcase that behaves as a digital twin of their physical sculptures.</p>
+                        
+                        <p class="body-text"><strong>Sculpting with Photons:</strong> Our solution focuses on physics-based volumetric light mapping. The 3D installation twin uses physical-rendering calculations to model how neon gas currents glow, transmit, and refract through thick hand-blown borosilicate glass. By adjusting variables like the Index of Refraction (IOR) and Volumetric Transmission, architects and curators can interactively inspect optical reflections and refractive bending, simulating physical parameters before fabrication.</p>
+                        
+                        <p class="body-text"><strong>Interactive Light Architecture:</strong> The digital installation is a functional spatial simulator. Positioned in a clean virtual darkroom, the light path projects onto environmental surfaces, illustrating ambient glow properties. This spatial simulation allows museum and luxury retail curators worldwide to remotely evaluate installation scale, light output, and environmental scattering.</p>
+                    </div>
+                    <div class="col-sidebar">
+                        <div class="technical-spec-box">
+                            <span class="mono box-title">// INSTALLATION METRICS</span>
+                            <ul class="spec-list mono">
+                                <li><span>MATERIALS:</span><span>Borosilicate Glass / Xenon Gas</span></li>
+                                <li><span>LIGHT SOURCE:</span><span>High Voltage Electrodes</span></li>
+                                <li><span>SHADER TECH:</span><span>Transmission & Refraction Maps</span></li>
+                                <li><span>PBR MODEL:</span><span>Physical Material IOR Mapping</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

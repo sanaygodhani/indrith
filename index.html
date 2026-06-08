@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDRITH | Kinetic Motion Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-text">INDRITH</span>
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="#">INDRITH</a>
+            </div>
+            <div class="menu-toggle">
+                <span class="menu-text">MENU</span>
+                <div class="menu-icon">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="line">ENGINEERING</span>
+                        <span class="line">MOTION</span>
+                        <span class="line">SYSTEMS</span>
+                    </h1>
+                    <p class="hero-subline">Immersive digital experiences through industrial-grade motion design and WebGL.</p>
+                </div>
+                <div class="hero-canvas-container">
+                    <canvas id="hero-canvas"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="manifesto" id="manifesto">
+            <div class="container">
+                <div class="manifesto-grid">
+                    <div class="label">MANIFESTO</div>
+                    <div class="manifesto-content">
+                        <p class="reveal-text">We believe motion is not decoration. It is the connective tissue of the digital world. Indrith bridges the gap between static design and kinetic storytelling, creating systems that breathe, react, and endure.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase" id="showcase">
+            <div class="showcase-sticky">
+                <div class="showcase-header font-sans">
+                    <h2 class="section-title">SELECTED WORKS</h2>
+                </div>
+                <div class="showcase-track">
+                    <a href="works/kinetic-identity/index.html" class="showcase-item">
+                        <div class="item-inner">
+                            <div class="item-img-wrapper">
+                                <img class="showcase-img" src="assets/images/kinetic_identity.png" alt="Kinetic Identity">
+                                <div class="scanner-overlay"></div>
+                                <div class="scanner-corner scanner-tl"></div>
+                                <div class="scanner-corner scanner-tr"></div>
+                                <div class="scanner-corner scanner-bl"></div>
+                                <div class="scanner-corner scanner-br"></div>
+                                <div class="scanner-meta">
+                                    <span class="mono">REF: VOID-01</span>
+                                    <span class="mono">COORDS: 45.1090° N, 14.2830° E</span>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-num mono">01</span>
+                                    <h3 class="item-title">KINETIC IDENTITY</h3>
+                                </div>
+                                <div class="item-details">
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">ROLE</span>
+                                        <span class="detail-value">Motion Branding</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">CLIENT</span>
+                                        <span class="detail-value">Void Labs</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">TECH</span>
+                                        <span class="detail-value">GSAP / WebGL Shaders</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">YEAR</span>
+                                        <span class="detail-value">2026</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="works/digital-sculpture/index.html" class="showcase-item">
+                        <div class="item-inner">
+                            <div class="item-img-wrapper">
+                                <img class="showcase-img" src="assets/images/digital_sculpture.png" alt="Digital Sculpture">
+                                <div class="scanner-overlay"></div>
+                                <div class="scanner-corner scanner-tl"></div>
+                                <div class="scanner-corner scanner-tr"></div>
+                                <div class="scanner-corner scanner-bl"></div>
+                                <div class="scanner-corner scanner-br"></div>
+                                <div class="scanner-meta">
+                                    <span class="mono">REF: NEON-GLOW</span>
+                                    <span class="mono">COORDS: 35.6762° N, 139.6503° E</span>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <div class="item-header">
+                                    <span class="item-num mono">02</span>
+                                    <h3 class="item-title">DIGITAL SCULPTURE</h3>
+                                </div>
+                                <div class="item-details">
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">ROLE</span>
+                                        <span class="detail-value">3D Interaction</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">CLIENT</span>
+                                        <span class="detail-value">Neon Glow Inc</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">TECH</span>
+                                        <span class="detail-value">Three.js / Canvas</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label mono">YEAR</span>
+                                        <span class="detail-value">2026</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="showcase-progress-container">
+                    <div class="showcase-progress-bar">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                    <div class="showcase-progress-label mono">TRACK STATUS // 0%</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">CAPABILITIES</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-num">01</span>
+                            <h3 class="service-name">Motion Systems</h3>
+                        </div>
+                        <p class="service-desc">Scalable animation frameworks for digital products and brand identities.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-num">02</span>
+                            <h3 class="service-name">Interactive WebGL</h3>
+                        </div>
+                        <p class="service-desc">Immersive 3D environments and generative components for the modern web.</p>
+                    </div>
+                    <div class="service-item">
+                        <div class="service-header">
+                            <span class="service-num">03</span>
+                            <h3 class="service-name">Visual Engineering</h3>
+                        </div>
+                        <p class="service-desc">The intersection of creative code and rigorous design precision.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-cta">
+                        <h2 class="cta-title">START A<br>CONVERSATION</h2>
+                        <a href="mailto:hello@indrith.com" class="cta-link">hello@indrith.com</a>
+                    </div>
+                    <div class="footer-bottom">
+                        <div class="footer-links">
+                            <a href="#">Instagram</a>
+                            <a href="#">Behance</a>
+                            <a href="#">LinkedIn</a>
+                        </div>
+                        <div class="footer-copyright">
+                            <span>&copy; 2026 INDRITH STUDIO</span>
+                            <span class="mono">40.7128° N, 74.0060° W</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
